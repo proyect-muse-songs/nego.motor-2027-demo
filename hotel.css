@@ -244,3 +244,25 @@
 .desk-adjustment-pending p[role="alert"]:empty { display: none; }
 .desk-adjustment-pending small { color: #4c5b50; }
 .desk-adjustment-pending .desk-change-amounts { padding: .55rem; border-radius: 6px; background: #fffcf3; }
+
+.hotel-nav-actions .nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 650;
+}
+.hotel-nav-actions .nav-link:hover { background: #eee8dc; }
+.hotel-nav-actions .nav-link[hidden] { display: none; }
+.reception-direct main > :not(#reception-panel),
+.reception-direct #reception-panel > summary,
+.reception-direct #browse-rooms,
+.reception-direct #open-reception { display: none; }
+.reception-direct #reception-panel { margin-top: .25rem; }
+.desk .desk-cover[hidden] { display: none; }
+.desk-cover h1 { margin: 0; color: inherit; font: 400 clamp(2.4rem, 6vw, 4.7rem)/1 Georgia, serif; letter-spacing: -.045em; }
+.desk-cover p { margin: 0; }
+@media(max-width:760px) {
+  .hotel-nav-actions .nav-link { padding-inline: .4rem; font-size: .82rem; }
+}

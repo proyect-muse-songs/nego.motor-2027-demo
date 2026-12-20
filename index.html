@@ -617,7 +617,8 @@
       <span class="wordmark">Casa Serena</span>
       <nav class="hotel-nav-actions" aria-label="Casa Serena">
         <button type="button" class="nav-rooms" id="browse-rooms">Habitaciones</button>
-        <button type="button" class="nav-rooms" id="open-reception">Recepción</button>
+        <a class="nav-rooms nav-link" id="open-reception" href="?vista=recepcion">Recepción</a>
+        <a class="nav-rooms nav-link" id="back-to-reservations" href="index.html" hidden>Volver a reservas</a>
       </nav>
     </header>
 
@@ -838,6 +839,11 @@
           <span class="summary-title">Recepción</span>
           <span class="desk-cover-copy">Reservas, pagos y devoluciones de prueba</span>
         </summary>
+        <div id="reception-direct-cover" class="desk-cover" hidden>
+          <span class="desk-brand">Casa Serena</span>
+          <h1>Recepción</h1>
+          <p class="desk-cover-copy">Reservas, pagos y devoluciones de prueba</p>
+        </div>
         <div class="reception-body">
           <dl id="reception-counts" class="desk-metrics" aria-label="Resumen de recepción"></dl>
           <div class="desk-workspace">

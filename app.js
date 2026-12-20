@@ -1711,10 +1711,6 @@
   }
 
   function bindEvents() {
-    document.getElementById('open-reception').addEventListener('click', function () {
-      dom.receptionPanel.open = true;
-      document.getElementById('desk-list-heading').focus();
-    });
     dom.deskSearch.addEventListener('input', function () { renderReception(readStore()); });
     dom.deskFilter.addEventListener('change', function () { renderReception(readStore()); });
     document.getElementById('desk-close').addEventListener('click', function () {
@@ -1816,6 +1812,14 @@
   }
 
   function init() {
+    var directReception = new URLSearchParams(window.location.search).get('vista') === 'recepcion';
+    if (directReception) {
+      document.body.classList.add('reception-direct');
+      document.title = 'Recepción · Casa Serena';
+      document.getElementById('reception-direct-cover').hidden = false;
+      document.getElementById('back-to-reservations').hidden = false;
+      dom.receptionPanel.open = true;
+    }
     setDefaultDates();
     bindEvents();
     renderDiscoveryRooms();
